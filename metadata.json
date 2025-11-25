@@ -1,0 +1,5 @@
+{
+  "name": "PromptArchitect AI",
+  "description": "An intelligent tool that converts messy user ideas into highly optimized, structured prompts tailored for specific AI models (Gemini, Midjourney, GPT, etc.).",
+  "requestFramePermissions": []
+}
